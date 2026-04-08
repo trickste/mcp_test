@@ -1,0 +1,5 @@
+fastapi
+langchain
+langchain_mcp_adapters
+langchain_ollama
+pydantic
